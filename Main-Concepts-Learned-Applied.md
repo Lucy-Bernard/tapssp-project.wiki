@@ -1,4 +1,4 @@
-# 🦀 Systems Programming Concepts Adherence
+# 🦀
 
 ## Project: Plant Care CLI - AI-Driven Plant Diagnostic System
 **Architecture**: Hexagonal (Ports & Adapters)  
